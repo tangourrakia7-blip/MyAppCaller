@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:background="#FAF5F7">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+<TextView android:id="@+id/txtajout_ajout" style="@style/CallerTitle" android:text="Nouveau contact"/><EditText android:id="@+id/ednom_ajout" style="@style/CallerField" android:hint="Nom" android:inputType="text"/><EditText android:id="@+id/edpseudo_ajout" style="@style/CallerField" android:hint="Pseudo" android:inputType="text"/><EditText android:id="@+id/edpwd_ajout" style="@style/CallerField" android:hint="Numéro de téléphone" android:inputType="phone"/><Button android:id="@+id/btnvalider_ajout" style="@style/CallerButton" android:text="Enregistrer le contact"/><Button android:id="@+id/btnannuler_ajout" style="@style/CallerSecondary" android:text="Annuler"/>
+</LinearLayout></ScrollView>

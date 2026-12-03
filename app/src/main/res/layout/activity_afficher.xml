@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#FAF5F7">
+<LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="20dp">
+<TextView android:id="@+id/txtaff_aff" style="@style/CallerTitle" android:text="Mes contacts"/><EditText android:id="@+id/edrech_aff" style="@style/CallerField" android:hint="Rechercher un nom, pseudo ou numéro" android:inputType="text"/>
+<Button android:id="@+id/btnajout_aff" style="@style/CallerButton" android:text="+ Ajouter un contact"/>
+<androidx.recyclerview.widget.RecyclerView android:id="@+id/rvnom_aff" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="16dp" android:clipToPadding="false" android:paddingBottom="16dp"/>
+</LinearLayout></FrameLayout>

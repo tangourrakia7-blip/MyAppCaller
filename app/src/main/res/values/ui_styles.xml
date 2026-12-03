@@ -1,0 +1,24 @@
+<resources>
+    <style name="CallerTitle">
+        <item name="android:layout_width">match_parent</item><item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">28sp</item><item name="android:textStyle">bold</item>
+        <item name="android:textColor">#332530</item><item name="android:layout_marginBottom">12dp</item>
+    </style>
+    <style name="CallerField">
+        <item name="android:layout_width">match_parent</item><item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">56dp</item><item name="android:layout_marginBottom">16dp</item>
+        <item name="android:background">@drawable/caller_field</item><item name="android:padding">16dp</item>
+        <item name="android:textSize">16sp</item><item name="android:textColor">#332530</item>
+        <item name="android:textColorHint">#756570</item>
+    </style>
+    <style name="CallerButton" parent="Widget.Material3.Button">
+        <item name="android:layout_width">match_parent</item><item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">56dp</item><item name="android:layout_marginTop">8dp</item>
+        <item name="android:textAllCaps">false</item><item name="android:textSize">16sp</item>
+        <item name="backgroundTint">#A63260</item><item name="android:textColor">#FFFFFF</item>
+        <item name="cornerRadius">16dp</item>
+    </style>
+    <style name="CallerSecondary" parent="CallerButton">
+        <item name="backgroundTint">#EEDFE6</item><item name="android:textColor">#772747</item>
+    </style>
+</resources>

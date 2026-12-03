@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:background="#FAF5F7">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+<TextView android:id="@+id/txtBienv_auth" style="@style/CallerTitle" android:text="Bienvenue"/><EditText android:id="@+id/ednom_auth" style="@style/CallerField" android:hint="Votre nom" android:inputType="text"/><EditText android:id="@+id/edpwd_auth" style="@style/CallerField" android:hint="Mot de passe" android:inputType="numberPassword"/><Button android:id="@+id/btnvalider_auth" style="@style/CallerButton" android:text="Se connecter"/><Button android:id="@+id/btnCnx_auth" style="@style/CallerSecondary" android:text="Rester connecté"/><Button android:id="@+id/btnquitter_auth" style="@style/CallerSecondary" android:text="Quitter"/>
+</LinearLayout></ScrollView>
